@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "AGENT67",
   "bot-account": {
-    "username": "Technoblade",
-    "password": "",
+    "username": "Agent",
+    "password": "2026",
     "type": "offline"
   },
   "server": {
-    "ip": "slobos13.aternos.me",
+    "ip": "CoreSMP-52uV.aternos.me",
     "port": 29195,
-    "version": "1.21.1"
+    "version": "0.20.1"
   },
   "position": {
     "enabled": true,
@@ -19,7 +19,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "Slobos"
+      "password": "2026"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,7 +31,7 @@
       "repeat-delay": 500,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Slobos!",
+        "hello everyone!",
         "I like to play Minecraft!"
       ]
     },
@@ -46,7 +46,7 @@
     }
   },
   "movement": {
-    "enabled": true,
+    "enabled": false,
     "circle-walk": {
       "enabled": true,
       "radius": 4,
