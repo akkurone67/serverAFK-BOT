@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "Agent",
     "password": "2026",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "CoreSMP-52uV.aternos.me",
